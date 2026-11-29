@@ -1,0 +1,10 @@
+{
+  "name": "retire-app-launcher",
+  "private": true,
+  "scripts": {
+    "start:tunnel": "npm --prefix ./TapRetire run start:tunnel",
+    "start:sim": "npm --prefix ./TapRetire run start:sim",
+    "open:ios": "npm --prefix ./TapRetire run open:ios",
+    "open:android": "npm --prefix ./TapRetire run open:android"
+  }
+}

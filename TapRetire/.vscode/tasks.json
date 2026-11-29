@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "TapRetire: start",
+			"type": "shell",
+			"command": "npm",
+			"args": ["run", "start"],
+			"isBackground": true,
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "TapRetire: test",
+			"type": "shell",
+			"command": "npm",
+			"args": ["run", "test"],
+			"group": "test",
+			"problemMatcher": []
+		}
+	]
+}

@@ -1,0 +1,5 @@
+
+# Personal data and backups, never committed
+/private/
+.DS_Store
+.idea/
