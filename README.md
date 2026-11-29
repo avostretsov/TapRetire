@@ -42,6 +42,18 @@ change access to the money already converted.
 - The next feature, a year-by-year early-retirement bridge plan, is specified in
   [`BRIDGE_SPEC.md`](TapRetire/docs/BRIDGE_SPEC.md).
 
+## Testing approach
+
+- **Spec first.** Each tax or access rule is written in [`TECH_SPEC.md`](TapRetire/docs/TECH_SPEC.md) with its
+  IRS source before any code, and the tests are built from that spec.
+- **Rules tested without the UI.** The domain functions are pure, so every rule is tested directly: 50 Jest tests
+  across 6 suites cover Roth ordering, 5-year windows, federal tax brackets, the pro-rata alert, CSV import and
+  saved data.
+- **Checked against the source.** Tax tables are tested against the cumulative amounts the IRS prints, not against
+  numbers worked out by the code.
+- **Every push is gated.** CI runs type checks, lint and the full test suite on every push and pull request.
+- **Next:** end-to-end tests of the main screens once the bridge plan lands and the UI settles.
+
 ## Run it
 
 ```bash
